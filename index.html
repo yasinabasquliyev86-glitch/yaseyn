@@ -2,76 +2,57 @@
 <html lang="az">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Yaseyn — Azərbaycan dili və ədəbiyyat köməkçisi</title>
-<link rel="manifest" href="/manifest.json">
-<link rel="apple-touch-icon" href="/icon-180.png">
-<meta name="theme-color" content="#7c3aed">
-<meta name="claude:search" content="Yaseyn Azərbaycan dili və ədəbiyyat fənni üzrə süni intellekt köməkçisidir. Qrammatika və ədəbiyyat sualları vermək, mətn yoxlamaq və test hazırlamaq olar. Rəngli, sadə söhbət səhifəsidir.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yaseyn — Azərbaycan dili və ədəbiyyat</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
 <style>
-:root{--bg:#f7f9fc;--ink:#14285a;--line:#cdd9ee;--red:#c22f3d;--card:#fff;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101a33;--ink:#e6ecfa;--line:#2c3d66;--red:#ff7b86;--card:#182546;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#101a33;--ink:#e6ecfa;--line:#2c3d66;--red:#ff7b86;--card:#182546;color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
-main{max-width:640px;margin:auto;padding:20px 16px 20px 28px;border-left:2px solid var(--red);min-height:100vh}
-h1{margin:0;font-size:2rem}
-p{margin:6px 0 16px}
-.msg{white-space:pre-wrap;overflow-wrap:anywhere;padding:10px 0;border-bottom:1px solid var(--line)}
-.me{color:var(--red);font-style:italic}
-textarea,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px}
-textarea{width:100%;padding:10px;margin:14px 0 8px}
-button{padding:8px 14px;margin:0 6px 6px 0;cursor:pointer}
-#send{background:var(--ink);color:var(--bg)}
-button:disabled{opacity:.5}
-small{display:block;margin-top:10px}
-h1{background:linear-gradient(100deg,#1d4ed8,#7c3aed 55%,#c2185b);color:#fff;padding:10px 18px;border-radius:12px}
-#chips button{color:#fff;border:0}
-#chips button:nth-child(1){background:#1d4ed8}
-#chips button:nth-child(2){background:#0f766e}
-#chips button:nth-child(3){background:#a16207}
-#chips button:nth-child(4){background:#7c3aed}
-#chips button:nth-child(5){background:#c2185b}
-#chips button:nth-child(6){background:#c2410c}
-textarea{border:2px solid #7c3aed}
-#send{background:#7c3aed;color:#fff;border-color:#7c3aed}
+body{margin:0;background:#f7f9fc;color:#14285a;font:17px/1.6 Georgia,serif}
+main{max-width:640px;margin:auto;padding:16px}
+h1{color:#fff;background:linear-gradient(100deg,#1d4ed8,#7c3aed 55%,#c2185b);padding:10px 18px;border-radius:12px}
+section{background:#fff;border-left:5px solid #7c3aed;border-radius:8px;padding:8px 14px;margin:14px 0}
+button{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:#fff;border:2px solid #cdd9ee;border-radius:8px;padding:8px 12px;margin:6px 0}
+button.ok{background:#d1fae5;border-color:#0f766e}
+button.no{background:#fee2e2;border-color:#c22f3d}
 </style>
 </head>
 <body>
 <main>
 <h1>Yaseyn</h1>
-<p>Azərbaycan dili və ədəbiyyat köməkçiniz. Sualınızı yazın.</p>
-<div id="chips">
-<button data-t="Mənsubiyyət şəkilçisi qəbul edəndə hansı sözlərdə sait düşür?">Sait düşümü</button>
-<button data-t="Bu cümlədəki səhvləri tap və izah et: ">Mətni yoxla</button>
-<button data-t="İsmin halları üzrə 5 sualdan ibarət test hazırla. Cavabları sonda ver.">Test hazırla</button>
-<button data-t="Bu ədəbi əsəri təhlil et (mövzu, ideya, obrazlar): ">Əsər təhlili</button>
-<button data-t="Bu yazıçının həyatı və yaradıcılığı haqqında məlumat ver: ">Yazıçı haqqında</button>
-<button data-t="Bu parçadakı bədii təsvir və ifadə vasitələrini tap və izah et: ">Bədii vasitələr</button>
-</div>
-<div id="log" aria-live="polite"></div>
-<textarea id="q" rows="3" placeholder="Sualınız…" aria-label="Sualınız"></textarea>
-<button id="send">Göndər</button>
-<small>Cavablar süni intellektlə hazırlanır və səhv ola bilər. Yalnız 18 yaşdan yuxarı istifadəçilər üçündür. Vacib qaydaları dərslikdən yoxlayın.</small>
+<h2>11-ci sinif: Sait düşümü</h2>
+<section>
+<p>İkihecalı bəzi sözlərə saitlə başlayan şəkilçi artırdıqda ikinci hecadakı qapalı sait (ı, i, u, ü) düşür.</p>
+<p><b>Həm mənsubiyyət, həm hal şəkilçisi ilə:</b> şəkil, fikir, səbir, cisim, eyib (fikrim, fikrə).</p>
+<p><b>Yalnız mənsubiyyət şəkilçisi ilə:</b> əyin, könül, qayın (könlüm, lakin könülə).</p>
+</section>
+<h2>Özünü yoxla</h2>
+<div id="quiz"></div>
+<p id="score" aria-live="polite"></p>
 </main>
 <script>
-const $=id=>document.getElementById(id),history=[];
-function add(text,cls){const d=document.createElement("div");d.className="msg "+(cls||"");d.textContent=text;$("log").append(d);return d}
-document.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{$("q").value=b.dataset.t;$("q").focus()});
-$("send").onclick=async()=>{
-const text=$("q").value.trim();if(!text)return;
-$("send").disabled=true;
-add(text,"me");const out=add("Düşünürəm…");
-try{
-const r=await fetch("/api/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:[...history.slice(-8),{role:"user",content:text}]})});
-const d=await r.json();
-if(!r.ok)throw new Error(d.error);
-out.textContent=d.text;
-history.push({role:"user",content:text},{role:"assistant",content:d.text});
-$("q").value="";
-}catch(e){out.textContent=e.message||"Cavab alınmadı."}
-$("send").disabled=false;
+// [sual, variantlar, düzgün variantın sırası]
+const Q=[
+["Hansı sözdə həm mənsubiyyət, həm də hal şəkilçisi artıranda sait düşür?",["könül","fikir","qayın"],1],
+["Hansı sözdə yalnız mənsubiyyət şəkilçisi artıranda sait düşür?",["şəkil","səbir","əyin"],2],
+["“Cisim” sözünə yönlük hal şəkilçisi artırın.",["cismə","cisimə","cisimyə"],0],
+["“Könül” sözü hansı sırada düzgün yazılıb?",["könülüm, könlə","könlüm, könülə","könülüm, könülə"],1],
+["Hansı yazılış səhvdir?",["eybim","şəklim","qayınım"],2]];
+let right=0,done=0;
+Q.forEach(([q,opts,c],i)=>{
+const box=document.createElement("section");
+const p=document.createElement("p");p.textContent=(i+1)+". "+q;box.append(p);
+opts.forEach((o,j)=>{
+const b=document.createElement("button");b.textContent=o;
+b.onclick=()=>{
+if(box.dataset.done)return;box.dataset.done=1;done++;
+if(j===c)right++;else b.className="no";
+box.querySelectorAll("button")[c].className="ok";
+if(done===Q.length)document.getElementById("score").textContent="Nəticə: "+right+" / "+Q.length;
 };
+box.append(b);
+});
+document.getElementById("quiz").append(box);
+});
 </script>
 </body>
 </html>
